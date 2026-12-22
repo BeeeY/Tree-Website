@@ -1,9 +1,44 @@
 body {    
-    background-color: #e4e4bb;
+    background-color: #bce4bb;
 }
 
-h1 {font-family: 'Jersey 15'; text-align: center;}
-p {font-family: 'Jersey 15'; text-align: center;}
+h1 {font-family: 'Jersey 15'; text-align: center; margin-bottom: 0;}
+p {font-family: 'Jersey 15'; text-align: center; margin-top: 0;}
 img {image-rendering: pixelated; margin: auto; display: block;}
-button {margin: auto; display: block;}
+button {font-family: 'Jersey 15'; margin: auto; display: block; margin-top: 8px; background-color: #a8cba7; border-radius: 15px; border: none; padding: 10px; font-size: 15px;}
 button[hidden] {display: none;}
+
+* {
+    box-sizing: border-box;
+}
+
+#tree {
+    position: relative;
+    width: fit-content;
+    margin: 16px auto;
+}
+ 
+#treeImage {
+    display: block;
+    width: 300px;
+    max-width: 80vw;
+    height: auto;
+}
+
+#tree.placing {
+    outline: 3px dashed gold;
+}
+
+.gift {
+    position: absolute;
+    width: 10%;
+    transform: translate(-50%, -50%);
+}
+ 
+.gift:hover {
+    transform: translate(-50%, -50%) scale(1.2);
+}
+ 
+#tree.placing .gift {
+    pointer-events: none;
+}
