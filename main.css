@@ -1,0 +1,9 @@
+body {    
+    background-color: #e4e4bb;
+}
+
+h1 {font-family: 'Jersey 15'; text-align: center;}
+p {font-family: 'Jersey 15'; text-align: center;}
+img {image-rendering: pixelated; margin: auto; display: block;}
+button {margin: auto; display: block;}
+button[hidden] {display: none;}
