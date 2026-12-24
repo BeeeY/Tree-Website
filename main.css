@@ -18,7 +18,7 @@ button[hidden] {display: none;}
     margin: 16px auto;
 }
  
-#treeImage {
+#treeImg {
     display: block;
     width: 300px;
     max-width: 80vw;
